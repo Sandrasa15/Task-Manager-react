@@ -1,16 +1,115 @@
-# React + Vite
+# 📝 Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Task Manager** built with React. This project was created to practice React fundamentals while building a functional and user-friendly application.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+👉 [View the live application](https://task-manager-react-puce-gamma.vercel.app/)
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Task Manager Preview](./screenshot.png)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ➕ Add new tasks
+* ✅ Mark tasks as completed
+* 🗑️ Delete tasks
+* 📊 Display total, completed, and remaining tasks
+* 🔍 Filter tasks by:
+
+  * All
+  * Active
+  * Completed
+* 🧹 Clear all completed tasks
+* 💾 Save tasks using `localStorage`
+* 🔄 Tasks persist after refreshing the page
+* 📱 Responsive user interface
+
+## 🛠️ Technologies Used
+
+* **React**
+* **JavaScript**
+* **HTML**
+* **CSS**
+* **Vite**
+* **localStorage**
+* **Vercel**
+
+## 📚 React Concepts Practiced
+
+This project helped me practice:
+
+* Components
+* `useState`
+* `useEffect`
+* Event handling
+* Rendering lists with `.map()`
+* React keys
+* Conditional rendering
+* Updating arrays in state
+* Working with objects
+* Browser `localStorage`
+* Filtering data
+* Deploying a React application
+
+## ⚙️ Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sandras15/Task-Manager-react.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Task-Manager-react
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Then open the local URL provided by Vite in your browser.
+
+## 📂 Project Structure
+
+```text
+Task-Manager-react/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## 🔮 Future Improvements
+
+Some features I may add in the future:
+
+* ✏️ Edit existing tasks
+* 🔎 Search tasks
+* 🏷️ Add task categories
+* 📅 Add deadlines
+* 🌙 Dark mode
+* 🔐 User authentication
+* ☁️ Backend database for persistent data across devices
+
+## 👩‍💻 Author
+**Sandra**
+
+This project is part of my journey learning React and modern frontend development.
