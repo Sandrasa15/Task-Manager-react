@@ -8,7 +8,8 @@ A simple and responsive **Task Manager** built with React. This project was crea
 
 ## 📸 Preview
 
-![Task Manager Preview](./screenshot.png)
+<img width="1917" height="874" alt="image" src="https://github.com/user-attachments/assets/87c2c060-c886-4635-b777-6105b6e48232" />
+
 
 ## ✨ Features
 
